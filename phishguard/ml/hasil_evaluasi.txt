@@ -1,0 +1,25 @@
+URL unik per domain: 219103 | phishing: 84288
+[[26142   821]
+ [ 5762 11096]]
+              precision    recall  f1-score   support
+
+        aman       0.82      0.97      0.89     26963
+    phishing       0.93      0.66      0.77     16858
+
+    accuracy                           0.85     43821
+   macro avg       0.88      0.81      0.83     43821
+weighted avg       0.86      0.85      0.84     43821
+
+Pada ambang blokir 0.8:
+[[26743   220]
+ [ 6928  9930]]
+              precision    recall  f1-score   support
+
+        aman      0.794     0.992     0.882     26963
+    phishing      0.978     0.589     0.735     16858
+
+    accuracy                          0.837     43821
+   macro avg      0.886     0.790     0.809     43821
+weighted avg      0.865     0.837     0.826     43821
+
+model.json tersimpan, jumlah fitur: 3385

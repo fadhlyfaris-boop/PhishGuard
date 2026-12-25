@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8">
+<style>
+:root{color-scheme:light dark}
+body{width:320px;margin:0;padding:14px;font:13px/1.5 "Segoe UI",system-ui,sans-serif}
+h1{font-size:16px;margin:0 0 10px}
+input[type=password]{width:100%;box-sizing:border-box;padding:7px}
+button{width:100%;padding:8px;margin-top:8px;cursor:pointer}
+#out{margin-top:12px;border-left:5px solid transparent;padding-left:10px;overflow-wrap:anywhere}
+#out.aman{border-color:#2e7d32}#out.mencurigakan{border-color:#ef6c00}#out.phishing{border-color:#c62828}
+</style>
+<h1>PhishGuard</h1>
+<label><input type="checkbox" id="enabled"> Blokir link phishing</label>
+<p><input type="password" id="key" placeholder="API key Gemini"></p>
+<button id="save">Simpan API key</button>
+<button id="run">Analisis email ini</button>
+<div id="out" role="status"></div>
+<script src="popup.js"></script>
